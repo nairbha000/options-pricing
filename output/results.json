@@ -1,0 +1,163 @@
+{
+  "base": {
+    "S": 100.0,
+    "K": 100.0,
+    "T": 0.25,
+    "r": 0.04,
+    "sigma": 0.2,
+    "call": 4.4852,
+    "put": 3.4902,
+    "parity_error": 0.0
+  },
+  "binomial": {
+    "steps": [
+      10,
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "abs_error": [
+      0.098292,
+      0.039201,
+      0.019887,
+      0.009956,
+      0.003986,
+      0.001993,
+      0.000997,
+      0.000498
+    ]
+  },
+  "american_put": {
+    "american": 3.5715,
+    "european": 3.4897,
+    "early_exercise_premium": 0.0818
+  },
+  "greeks": {
+    "delta": {
+      "analytic": 0.559618,
+      "finite_diff": 0.559618
+    },
+    "gamma": {
+      "analytic": 0.039448,
+      "finite_diff": 0.039449
+    },
+    "vega": {
+      "analytic": 19.723967,
+      "finite_diff": 19.723967
+    },
+    "theta": {
+      "analytic": -9.948648,
+      "finite_diff": -9.948648
+    }
+  },
+  "greeks_max_rel_error": 1.7467477308089738e-05,
+  "smile": {
+    "model": "Heston",
+    "params": {
+      "v0": 0.04,
+      "kappa": 2.0,
+      "theta": 0.04,
+      "xi": 0.6,
+      "rho": -0.7
+    },
+    "T": 0.5,
+    "strikes": [
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0,
+      105.0,
+      110.0,
+      115.0,
+      120.0,
+      125.0,
+      130.0
+    ],
+    "implied_vol": [
+      0.2951,
+      0.2777,
+      0.2601,
+      0.2421,
+      0.2238,
+      0.2049,
+      0.1858,
+      0.1674,
+      0.1521,
+      0.1428,
+      0.1396,
+      0.1401,
+      0.1425
+    ]
+  },
+  "smile_summary": {
+    "iv_80": 0.2601,
+    "iv_100": 0.1858,
+    "iv_120": 0.1396,
+    "skew_80_minus_120_vol_pts": 12.05
+  },
+  "hedge_frequency": [
+    {
+      "rebalance": "Monthly (3)",
+      "steps": 3,
+      "mean": 0.0204,
+      "std": 1.843,
+      "std_pct_premium": 41.09
+    },
+    {
+      "rebalance": "Weekly (13)",
+      "steps": 13,
+      "mean": 0.0028,
+      "std": 0.9355,
+      "std_pct_premium": 20.86
+    },
+    {
+      "rebalance": "Daily (63)",
+      "steps": 63,
+      "mean": 0.0034,
+      "std": 0.4295,
+      "std_pct_premium": 9.58
+    },
+    {
+      "rebalance": "4x daily (252)",
+      "steps": 252,
+      "mean": -0.0011,
+      "std": 0.2208,
+      "std_pct_premium": 4.92
+    }
+  ],
+  "vol_mismatch": [
+    {
+      "realized_vol": 0.15,
+      "mean_pnl": 0.9899,
+      "std_pnl": 0.4619,
+      "price_gap_reference": 0.9848,
+      "pct_paths_profitable": 99.8
+    },
+    {
+      "realized_vol": 0.2,
+      "mean_pnl": 0.002,
+      "std_pnl": 0.4352,
+      "price_gap_reference": 0.0,
+      "pct_paths_profitable": 50.2
+    },
+    {
+      "realized_vol": 0.25,
+      "mean_pnl": -0.9952,
+      "std_pnl": 0.6806,
+      "price_gap_reference": -0.9869,
+      "pct_paths_profitable": 2.2
+    }
+  ],
+  "transaction_costs": {
+    "bps": 5,
+    "mean_cost": 0.1833,
+    "cost_pct_premium": 4.09
+  }
+}
