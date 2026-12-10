@@ -1,5 +1,7 @@
 # Options Pricing, Volatility Smile & Delta-Hedging Simulation
 
+[![tests](https://github.com/nairbha000/options-pricing/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/options-pricing/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.12-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 A from-scratch Python toolkit for pricing European and American options, computing the Greeks, backing out implied volatility, and testing how well delta hedging actually works when markets don't follow textbook assumptions.
 
 ## Questions
